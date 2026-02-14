@@ -1,0 +1,14 @@
+Console.WriteLine("Как вас зовут?");
+string name = Console.ReadLine();
+Console.WriteLine("Сколько вам лет?");
+int age = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Кто ты по жизни?");
+string heInLife = Console.ReadLine();
+Console.WriteLine("Ты ходишь в спортзал?");
+string sport = Console.ReadLine();
+Console.WriteLine(" ");
+Console.WriteLine(" ");
+Console.WriteLine($"Вас зовут - {name}.");
+Console.WriteLine($"Вам {age} лет.");
+Console.WriteLine($"Вы по жизни {heInLife}.");
+Console.WriteLine($"На вопрос \"Ходите ли вы в спортзал?\" ваш ответ - { sport}");
